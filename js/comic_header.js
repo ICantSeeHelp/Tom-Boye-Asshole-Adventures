@@ -13,7 +13,7 @@ document.querySelector(".writeHeader").innerHTML = `
             <a id="play" class = "navText" href="extras.html">EXTRAS</a>| 
             <a id="play" class = "navText" href="fanart.html">FANART</a>|
             <a id="money" class = "moneyText" href="boyebucks.html">BOYE BUCK$</a>|
-            <a id="play" class = "navText" href="https://ko-fi.com/icantseehelp">KOFI</a>
+            <a id="play" class = "navText" href="support.html">SUPPORT</a>
         </div>
 
 

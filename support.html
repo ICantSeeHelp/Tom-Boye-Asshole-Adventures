@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" type="image/png" href="img/Extras/icon.png">    <title>FANART | TOM BOYE ASSHOLE ADVENTURES</title>
+
+    <!-- style -->
+    <link href="style.css" rel="stylesheet" type="text/css" media="all">
+
+</head>
+<body align="center">
+
+    
+    <!-- header -->
+    <div class="writeHeader"></div>
+
+    <!-- this character page kind of sucks, its more of an example of the kinds of supplementary pages you can potentially add-->
+    
+    <div class="subPage clearfix" align="center">
+        <br>
+        <h1>WAYS TO HELP ME OUT : D</h1>
+        
+        <h3>Tom Boye Asshole Adventures is run by an unemployed neet (me) so if  youd like,<br> please conider helping me out! your support means the world to me and goes a long way</h3>
+        
+        
+        <div> 
+
+            <div>
+                <br>    
+                <a href="https://www.redbubble.com/people/ICSH/shop?anchor=profile"><h1> Tom Boye Stickers on RedBubble!</h1></a>
+                
+                <a href="https://www.redbubble.com/people/ICSH/shop?anchor=profile"><img src="img/support/Capture.PNG"></a>
+                <h3>I plan to add more soon but ive got 3 up at the moment!<a href="https://www.redbubble.com/people/ICSH/shop?anchor=profile">Heres the Link if youd like to check them out!</a></h3>
+                
+                
+            
+            </div>
+            
+            <div>
+                <a href="https://ko-fi.com/icantseehelp"><h1>Ko-fi</h1></a>
+                <h3>I also have a ko-fi, ofc you dont have to donate anything, but any little bit helps :D</h3>
+          
+                <iframe id='kofiframe' src='https://ko-fi.com/icantseehelp/?hidefeed=true&widget=true&embed=true&preview=true' style='border:none;width:60%;padding:1px;background:#000000;' height='632' title='icantseehelp'></iframe>
+                
+                
+                
+            </div>            
+            
+            <div>
+                <h1>Spread the word!</h1>
+                <h3>i have alot of fun working on my stupid gay mspaint comic, just sharing around and getting more eyes on it means the utter world to me and i thank all you for reading, even if youre not in position to send anything i appluad u for readint through and you have my thanks, have a nice day :D</h3>        
+                
+                
+            </div>
+        </div>
+        
+    
+    </div>
+
+    <!-- footer -->
+    <div class="writeFooter"></div>
+
+<!-- at the end of this page we only call the header and footer scripts, because we don't need use any functions from the other scripts. -->
+<script src="js/comic_header.js" defer></script>
+<script src="js/comic_footer.js" defer></script>
+<script>
+    
+        document.addEventListener("DOMContentLoaded", () => {
+        const overlay = document.getElementById("age-gate-overlay");
+        const yesBtn = document.getElementById("btn-yes");
+        const noBtn = document.getElementById("btn-no");
+
+        console.log(localStorage.getItem("ageVerified"));
+
+
+        // Check if user has already verified age
+        if (localStorage.getItem("ageVerified") !== "true") {
+        overlay.style.display = "flex"; 
+        document.body.style.overflow = "hidden";
+    } else {
+        overlay.style.display = "none";
+        document.body.style.overflow = "auto";
+    }
+
+        yesBtn.addEventListener("click", () => {
+          localStorage.setItem("ageVerified", "true");
+          overlay.style.display = "none";
+          document.body.style.overflow = "auto";
+          console.log(localStorage.getItem("ageVerified"));
+
+        });
+
+        noBtn.addEventListener("click", () => {
+            window.open('https://youtu.be/wg1MCgq-nHI', '_blank').focus();
+        });
+      });
+        
+
+</script>
+</body>
+
+</html>
