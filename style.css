@@ -118,7 +118,89 @@ header img {
   border: 2px groove #d4c5b4;
   border-radius: 5px;
   cursor: pointer;
+  }
+
+    .btn {
+      margin: 20px;
+      padding: 15px;
+      font-weight: 700;
+      font-size: 2rem;
+      text-decoration: none;
+      text-align: center;
+      transition: all .5s ease; 
+        
+    }
+
+    .btn--doar {
+      color: #e5dbd0;
+      padding-right: 0;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);
+      width: auto;
+
+    }
+
+    .btn--doar:hover { 
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);  
+    }
+
+    .btn--doar:after {
+      content: url(img/Extras/fangs.png);
+      position: relative;
+      top: 15px;
+      right: -55px;
+      transition: all 0.2s ease;
+    }
+
+    .btn--doar:hover:after {
+      margin: -5px 15px;
+      right: 0px;
+    }
+
+.doarOn {
+          color: #b46f6c;
 }
+.doarOn:after {
+      margin: -5px 15px;
+      right: 0px;
+    }
+
+    .btn--love {
+      color: #e5dbd0;
+      padding-right: 0;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);
+      width: auto;
+
+    }
+
+    .btn--love:hover { 
+      color: #b46d96;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);  
+    }
+
+    .btn--love:after {
+      content: url(img/Extras/heart.png);
+      position: relative;
+      top: 15px;
+      right: -55px;
+      transition: all 0.2s ease;
+    }
+
+    .btn--love:hover:after {
+      margin: -5px 15px;
+      right: 0px;
+    }
+    
+.loveOn {
+    color: #b46d96;
+
+}
+
+.loveOn:after {
+      margin: -5px 15px;
+      right: 0px;
+    }
+
+
 
 .testbtn:hover {
   color: #ffffff;
@@ -200,11 +282,18 @@ font-family: 'serif';
 }
 
 /*----------------------- IMG GALLERY SHIT  */
+.dropdownHider{
+    display: none;
+}
+
 .gallery {
-  display: flex;
   flex-wrap: wrap;
   justify-content: flex-start;
 }       
+
+.show{
+    display: flex;
+}
 
   .responsive {
       float: left;
@@ -292,10 +381,6 @@ font-family: 'serif';
     padding-right: 20px;
 }
 
-/* specific to Characters */
-.charTable, .charTable td { 
-  width: 100%;
-}
 
 
 /* link colors */

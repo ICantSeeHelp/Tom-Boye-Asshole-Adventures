@@ -1,0 +1,77 @@
+
+<style>
+    
+    * {
+      outline:none;
+      text-decoration:none;
+      border:none;
+    }
+
+    body {
+      background-color: #ecf0f1;
+      font-size: 2rem;
+      font-family: arial;
+    }
+
+    .content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    div { 
+      margin: 50px auto;
+    }
+
+    .btn {
+      padding: 15px;
+      font-weight: 700;
+      font-size: 2rem;
+      text-decoration: none;
+      text-align: center;
+      transition: all .5s ease; 
+    }
+
+    .btn--doar {
+      color: #fff;
+      padding-right: 0;
+      background-color: #000000;
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);
+
+    }
+
+    .btn--doar:hover { 
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 100% 100%, 0 100%);  
+    }
+
+    .btn--doar:after {
+      content: "ASS";
+      color: #e74c3c;
+      font-family: serif;
+      display: inline-block;
+      position: relative;
+      right: -55px;
+      transition: all 0.2s ease;
+    }
+
+    .btn--doar:hover:after {
+      margin: -5px 15px;
+      right: 0px;
+    }
+
+
+
+
+
+
+
+}</style>
+
+<section class="content">
+  <div>
+    <a href="" class="btn btn--doar">Doar</a>
+  </div>
+  
+
+
+
+</section>
