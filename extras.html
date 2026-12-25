@@ -307,21 +307,30 @@
         </div>
         </div> 
         
-        <br>
+        FUCKING BULLSHITT PADDING FUCKK
             
         </div>
         
         <br>
         
         
+
+        
+        <img>
+        <div class = "temp" width = "100px">
+            <div class="bar"><h2>Interactable Buster!</h2></div>
+
+        
+                <div id = "Flash"></div>
+        
+        <h3>right now all he can do is eat burgers, get fat and jerk off.</h3>
+        </div>
+        
+        <br>
+        
         <img src ="img/button.png" id="play2"  class="button">
         <a href ="https://gloobion.github.io/GxR/index.html?pg=1#showComicc"><img src="img/banner_button.png" class="button" id="play2"> </a>
         <h3>If you like Tom Boye, check out my Friends webcomic: GXR!</h3>
-        
-        <img>
-        <div id = "Flash"></div>
-
-
          
     </div>
          
@@ -336,13 +345,16 @@
     <div class="writeFooter"></div>
     </div>
 <!-- at the end of this page we only call the header and footer scripts, because we don't need use any functions from the other scripts. -->
-        <script>
+
+<script>
     window.RufflePlayer = window.RufflePlayer || {};
 
     window.addEventListener("DOMContentLoaded", () => {
         let ruffle = window.RufflePlayer.newest();
         let player = ruffle.createPlayer();
         let container = document.getElementById("Flash");
+        player.style.width = "463px"; 
+        player.style.height = "625px";
         container.appendChild(player);
         player.ruffle().load("img/Extras/desktopBuster.swf");
     });
